@@ -68,8 +68,6 @@ cd nome-do-projeto
 
  Inovação , Sustentabilidade e competitividade empresarial 
 
-Projeto A3 - 2026.2
-
 ## 📄 Licença
 
 Projeto acadêmico desenvolvido exclusivamente para fins educacionais.
