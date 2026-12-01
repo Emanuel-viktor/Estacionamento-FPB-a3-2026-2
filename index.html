@@ -1,0 +1,597 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Estacionamento - Faculdade</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- =========================
+         MENU LATERAL
+    ========================== -->
+
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">🚗</div>
+
+        <div>
+          <h2>FPB</h2>
+          <span></span>
+        </div>
+      </div>
+
+      <nav>
+       <a href="dashboard.html"><span>▦</span>Dashboard</a>
+
+      <nav>
+        <a class="active">
+          <span>🅿️</span>
+          Mapa de Vagas
+        </a>
+
+        <a href="veiculos.html">
+          <span>🚘</span>
+          Veículos
+        </a>
+      </nav>
+    </aside>
+
+    <!-- =========================
+         MAIN
+    ========================== -->
+
+    <main class="main">
+      <!-- HEADER -->
+
+      <header class="header">
+        <div>
+          <h1>Mapa do Estacionamento</h1>
+
+          <p>Visualize a ocupação das vagas em tempo real</p>
+        </div>
+
+        <div class="user">
+          <div class="notification">🔔</div>
+
+          <div class="avatar">P</div>
+
+          <div>
+            <strong>Administrador</strong>
+
+            <small> Acesso administrativo </small>
+          </div>
+        </div>
+      </header>
+
+      <!-- =========================
+             CARDS
+        ========================== -->
+
+      <section class="stats">
+        <div class="stat-card livre">
+          <div class="stat-icon">🟢</div>
+
+          <div>
+            <strong id="vagasLivres"> 25 </strong>
+
+            <span> Vagas Livres </span>
+          </div>
+        </div>
+
+        <div class="stat-card ocupado">
+          <div class="stat-icon">🔴</div>
+
+          <div>
+            <strong id="vagasOcupadas"> 14 </strong>
+
+            <span> Vagas Ocupadas </span>
+          </div>
+        </div>
+
+        <div class="stat-card total">
+          <div class="stat-icon">🅿️</div>
+
+          <div>
+            <strong id="totalVagas"> 51 </strong>
+
+            <span> Total de Vagas </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================
+             CONTENT
+        ========================== -->
+
+      <section class="content">
+        <!-- =========================
+                 MAPA
+            ========================== -->
+
+        <div class="parking-area">
+          <div class="parking-title">
+            <div>
+              <h2>Estacionamento da Faculdade</h2>
+
+              <p>Clique em uma vaga para alterar o status</p>
+            </div>
+
+            <div class="legend">
+              <span>
+                <i class="dot green"></i>
+
+                Livre
+              </span>
+
+              <span>
+                <i class="dot red"></i>
+
+                Ocupada
+              </span>
+            </div>
+          </div>
+
+          <!-- =========================
+                     PLANTA DO ESTACIONAMENTO
+                ========================== -->
+
+          <div class="parking-map">
+            <!-- =========================
+                         VAGAS 07 - 01
+                    ========================== -->
+
+            <div class="top-parking">
+              <div class="vaga livre">
+                <span>07</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>06</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>05</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>04</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>03</span>
+                🚗
+              </div>
+
+              <div class="vaga ocupada">
+                <span>02</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>01</span>
+                🚗
+              </div>
+            </div>
+
+            <!-- PRÉDIO DA FACULDADE -->
+
+            <div class="faculdade">
+              <div class="faculdade-icon">🏫</div>
+
+              <strong>FPB</strong>
+            </div>
+
+            <!-- =========================
+                         MOTOS
+                    ========================== -->
+
+            <div class="motos">
+              <span>🏍️</span>
+
+              <strong> MOTOS </strong>
+            </div>
+
+            <div class="faculdade">
+              <strong>FPB</strong>
+            </div>
+
+            <!-- =========================
+                         ENTRADA
+                    ========================== -->
+
+            <div class="gate">
+              🚧
+
+              <strong> ENTRADA / SAÍDA </strong>
+            </div>
+
+            <!-- =========================
+                         VAGAS DIREITA
+                    ========================== -->
+
+            <div class="right-parking">
+              <br />
+              <br />
+              <br />
+              <br />
+              <div class="vaga livre">
+                <span>58</span>
+                🚗
+              </div>
+              <div class="vaga livre">
+                <span>57</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>56</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>55</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>54</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>53</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>52</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>51</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>50</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>49</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>48</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>47</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>46</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>45</span>
+                🚗
+              </div>
+
+              <div>
+                <span>X</span>
+              </div>
+
+              <div class="vaga livre">
+                <span>44</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>43</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>42</span>
+                🚗
+              </div>
+            </div>
+
+            <!-- =========================
+                         VAGAS ESQUERDA
+                    ========================== -->
+
+            <div class="left-parking">
+              <div class="vaga livre">
+                <span>24</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>25</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>26</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>27</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>28</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>29</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>30</span>
+                🚗
+              </div>
+            </div>
+
+            <!-- =========================
+                         FILEIRA 15 - 08
+                    ========================== -->
+
+            <div class="middle-top">
+              <div class="vaga livre">
+                <span>15</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>14</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>13</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>12</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>11</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>10</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>09</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>08</span>
+                🚗
+              </div>
+            </div>
+
+            <!-- =========================
+                         FILEIRA 23 - 16
+                    ========================== -->
+
+            <div class="middle-second">
+              <div class="vaga livre">
+                <span>23</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>22</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>21</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>20</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>19</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>18</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>17</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>16</span>
+                🚗
+              </div>
+            </div>
+
+            <div class="faculdade-inferior"><strong>FPB</strong></div>
+
+            <!-- =========================
+                         FILEIRA INFERIOR
+                    ========================== -->
+
+            <div class="middle-bottom">
+              <div class="vaga livre">
+                <span>31</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>32</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>33</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>34</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>35</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>36</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>37</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>38</span>
+                🚗
+              </div>
+            </div>
+
+            <!-- =========================
+                         VAGAS 32 E 33
+                    ========================== -->
+
+            <div class="bottom-parking">
+              <div class="vaga livre">
+                <span>39</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>40</span>
+                🚗
+              </div>
+
+              <div class="vaga livre">
+                <span>41</span>
+                🚗
+              </div>
+            </div>
+
+            <!-- =========================
+                         SETAS / CORREDORES
+                    ========================== -->
+
+            <div class="arrow-horizontal arrow-one">←</div>
+
+            <div class="arrow-horizontal arrow-two">→</div>
+
+            <div class="arrow-horizontal arrow-three">←</div>
+
+            <div class="arrow-horizontal arrow-four">→</div>
+
+            <div class="arrow-vertical">
+              ↑
+              <br />
+              ↓
+            </div>
+
+            <!-- ENTRADA / SAÍDA -->
+          </div>
+        </div>
+
+        <!-- =========================
+                 PAINEL DIREITO
+            ========================== -->
+
+        <aside class="right-panel">
+          <div class="panel">
+            <h3>Resumo</h3>
+
+            <div class="summary">
+              <div>
+                <span> Vagas livres </span>
+
+                <strong class="green-text" id="resumoLivres"> 35 </strong>
+              </div>
+
+              <div>
+                <span> Vagas ocupadas </span>
+
+                <strong class="red-text" id="resumoOcupadas"> 14 </strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3>Vagas por área</h3>
+
+            <div class="block-summary">
+              <div>
+                <span>Superior</span>
+                <strong>2 / 7</strong>
+              </div>
+
+              <div>
+                <span>Centro</span>
+                <strong>8 / 24</strong>
+              </div>
+
+              <div>
+                <span>Lateral esquerda</span>
+                <strong>2 / 7</strong>
+              </div>
+
+              <div>
+                <span>Lateral direita</span>
+                <strong>4 / 17</strong>
+              </div>
+
+              <div>
+                <span>Inferior</span>
+                <strong>1 / 3</strong>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <script src="scriptindex.js"></script>
+  </body>
+</html>

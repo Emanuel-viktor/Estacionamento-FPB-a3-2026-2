@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard - Estacionamento FPB</title>
+    <link rel="stylesheet" href="dashboard.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">🚗</div>
+        <div>
+          <h2>FPB</h2>
+          <span>Controle de Estacionamento</span>
+        </div>
+      </div>
+
+      <nav>
+        <a class="active" href="#"><span>▦</span> Dashboard</a>
+        <a href="index.html"><span>🅿️</span> Mapa de Vagas</a>
+        <a href="veiculos.html"><span>🚘</span> Veículos</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="status-dot"></div>
+        <div><small>Status do sistema</small><strong>Operacional</strong></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="header">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Visão geral do estacionamento da faculdade</p>
+        </div>
+        <div class="user">
+          <div class="notification">🔔</div>
+          <div class="avatar">AD</div>
+          <div>
+            <strong>Administrador</strong
+            ><small>Gestão do estacionamento</small>
+          </div>
+        </div>
+      </header>
+
+      <section class="welcome-row">
+        <div>
+          <h2>Bem-vindo ao painel!</h2>
+          <p>Acompanhe os principais indicadores do estacionamento.</p>
+        </div>
+        <div class="date-box">
+          <span>📅</span><strong id="currentDate">--</strong>
+        </div>
+      </section>
+
+      <section class="stats">
+        <article class="stat-card">
+          <div class="stat-icon blue">🅿️</div>
+          <div>
+            <span>Total de vagas</span><strong id="totalVagas">51</strong
+            ><small>Capacidade cadastrada</small>
+          </div>
+        </article>
+        <article class="stat-card livre">
+          <div class="stat-icon green">✓</div>
+          <div>
+            <span>Vagas disponíveis</span><strong id="vagasLivres">29</strong
+            ><small>50% do estacionamento</small>
+          </div>
+        </article>
+        <article class="stat-card ocupado">
+          <div class="stat-icon red">🚗</div>
+          <div>
+            <span>Vagas ocupadas</span><strong id="vagasOcupadas">29</strong
+            ><small>50% do estacionamento</small>
+          </div>
+        </article>
+        <article class="stat-card">
+          <div class="stat-icon purple">🚘</div>
+          <div>
+            <span>Veículos cadastrados</span><strong>128</strong
+            ><small>Cadastro fictício</small>
+          </div>
+        </article>
+      </section>
+
+      <section class="content-grid">
+        <article class="panel occupancy-panel">
+          <div class="panel-heading">
+            <div>
+              <h3>Ocupação do estacionamento</h3>
+              <p>Distribuição atual das vagas</p>
+            </div>
+          </div>
+          <div class="occupancy-content">
+            <div class="donut" aria-label="37,5% das vagas ocupadas">
+              <div><strong>37,5%</strong><span>Ocupação</span></div>
+            </div>
+            <div class="legend-list">
+              <div>
+                <span><i class="dot green"></i> Disponíveis</span
+                ><strong>29 vagas</strong>
+              </div>
+              <div>
+                <span><i class="dot red"></i> Ocupadas</span
+                ><strong>29 vagas</strong>
+              </div>
+              <div>
+                <span><i class="dot gray"></i> Total</span
+                ><strong>58 vagas</strong>
+              </div>
+            </div>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" style="width: 37.5%"></div>
+          </div>
+          <div class="progress-labels">
+            <span>0% ocupado</span><span>100% ocupado</span>
+          </div>
+        </article>
+
+        <article class="panel movement-panel">
+          <div class="panel-heading">
+            <div>
+              <h3>Movimentação de hoje</h3>
+              <p>Entradas e saídas registradas</p>
+            </div>
+            <span class="live-dot">● Hoje</span>
+          </div>
+          <div class="movement-numbers">
+            <div>
+              <span class="movement-icon entry">↘</span>
+              <div><strong>32</strong><small>Entradas</small></div>
+            </div>
+            <div>
+              <span class="movement-icon exit">↗</span>
+              <div><strong>17</strong><small>Saídas</small></div>
+            </div>
+          </div>
+          <div class="movement-note">
+            Última atualização: <strong>18:30</strong>
+          </div>
+        </article>
+
+        <article class="panel block-panel">
+          <div class="panel-heading">
+            <div>
+              <h3>Ocupação por setor</h3>
+              <p>Distribuição fictícia das vagas</p>
+            </div>
+          </div>
+          <div class="sector-row">
+            <div class="sector-info">
+              <strong>Bloco A</strong><span>6 de 8 ocupadas</span>
+            </div>
+            <div class="sector-track"><i style="width: 75%"></i></div>
+          </div>
+          <div class="sector-row">
+            <div class="sector-info">
+              <strong>Bloco B</strong><span>5 de 8 ocupadas</span>
+            </div>
+            <div class="sector-track"><i style="width: 62.5%"></i></div>
+          </div>
+          <div class="sector-row">
+            <div class="sector-info">
+              <strong>Bloco C</strong><span>4 de 8 ocupadas</span>
+            </div>
+            <div class="sector-track"><i style="width: 50%"></i></div>
+          </div>
+        </article>
+      </section>
+
+      <section class="panel recent-panel">
+        <div class="panel-heading">
+          <div>
+            <h3>Movimentações recentes</h3>
+            <p>Últimos registros do estacionamento</p>
+          </div>
+          <button id="refreshButton" class="refresh-button">↻ Atualizar</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Veículo</th>
+                <th>Placa</th>
+                <th>Horário</th>
+                <th>Movimentação</th>
+                <th>Status</th>
+              </tr>
+            </thead>
+            <tbody id="recentRows">
+              <tr>
+                <td>Fiat Argo</td>
+                <td>ABC-1D23</td>
+                <td>18:25</td>
+                <td>Entrada</td>
+                <td><span class="status occupied">No estacionamento</span></td>
+              </tr>
+              <tr>
+                <td>Honda Civic</td>
+                <td>DEF-4G56</td>
+                <td>18:12</td>
+                <td>Saída</td>
+                <td><span class="status exited">Saiu</span></td>
+              </tr>
+              <tr>
+                <td>Chevrolet Onix</td>
+                <td>GHI-7J89</td>
+                <td>17:58</td>
+                <td>Entrada</td>
+                <td><span class="status occupied">No estacionamento</span></td>
+              </tr>
+              <tr>
+                <td>Volkswagen Polo</td>
+                <td>JKL-2M34</td>
+                <td>17:41</td>
+                <td>Saída</td>
+                <td><span class="status exited">Saiu</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+      <footer>
+        FPB • Sistema de Controle de Estacionamento
+        <span>Protótipo acadêmico — dados fictícios</span>
+      </footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

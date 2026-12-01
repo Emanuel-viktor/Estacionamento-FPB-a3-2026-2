@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Veículos | Estacionamento FPB</title>
+    <link rel="stylesheet" href="veiculos.css" />
+    <script src="veiculos.js" defer></script>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <div class="logo">
+        <div class="logo-icon">🚗</div>
+        <div>
+          <h2>Estacionamento</h2>
+          <span>Faculdade FPB</span>
+        </div>
+      </div>
+
+      <nav>
+        <a href="dashboard.html"><span>🅿️</span> Dashboard</a>
+        <a href="index.html"><span>▦</span> Mapa de Vagas</a>
+        <a href="veiculos.html" class="active"><span>🚘</span> Veículos</a>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="status-indicator"></div>
+        <div><small>Sistema</small><strong>Online</strong></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="header">
+        <div>
+          <h1>Veículos</h1>
+          <p>Gerencie os veículos cadastrados no estacionamento</p>
+        </div>
+        <div class="user">
+          <div class="user-info">
+            <strong>Administrador</strong><small>Controle de acesso</small>
+          </div>
+          <div class="avatar">AD</div>
+        </div>
+      </header>
+
+      <section class="stats">
+        <article class="stat-card">
+          <div class="stat-icon">🚘</div>
+          <div>
+            <strong id="totalVeiculos">0</strong><span>Total de veículos</span>
+          </div>
+        </article>
+        <article class="stat-card livre">
+          <div class="stat-icon">✓</div>
+          <div>
+            <strong id="totalAtivos">0</strong><span>Cadastros ativos</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="vehicles-panel">
+        <div class="panel-heading">
+          <div>
+            <h2>Veículos cadastrados</h2>
+            <p>Lista de veículos autorizados a utilizar o estacionamento</p>
+          </div>
+          <button class="btn-cadastrar" id="openModalBtn">
+            ＋ Cadastrar veículo
+          </button>
+        </div>
+
+        <div class="filters">
+          <div class="search">
+            <span>⌕</span>
+            <input
+              type="search"
+              id="buscaVeiculo"
+              placeholder="Buscar por placa, proprietário ou modelo..."
+            />
+          </div>
+          <select id="filtroTipo" aria-label="Filtrar por tipo">
+            <option value="">Todos os veículos</option>
+            <option value="Carro">Carros</option>
+            <option value="Moto">Motos</option>
+          </select>
+        </div>
+
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>VEÍCULO</th>
+                <th>PLACA</th>
+                <th>PROPRIETÁRIO</th>
+                <th>TIPO</th>
+                <th>STATUS</th>
+                <th>AÇÃO</th>
+              </tr>
+            </thead>
+            <tbody id="listaVeiculos"></tbody>
+          </table>
+          <div class="empty-state" id="emptyState" hidden>
+            <div class="empty-symbol">🚘</div>
+            <strong>Nenhum veículo encontrado</strong>
+            <p>Cadastre um veículo ou altere sua pesquisa.</p>
+          </div>
+        </div>
+        <div class="table-footer">
+          <span id="contadorLista">0 veículos cadastrados</span
+          ><span>Estacionamento FPB</span>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal-overlay" id="modalCadastro" aria-hidden="true">
+      <div class="modal">
+        <button
+          class="modal-fechar"
+          id="closeModalBtn"
+          type="button"
+          aria-label="Fechar"
+        >
+          ×
+        </button>
+        <h2>Cadastrar veículo</h2>
+        <p>Preencha os dados para adicionar um veículo ao sistema.</p>
+        <form id="formVeiculo">
+          <label for="proprietario">Nome do proprietário</label>
+          <input
+            type="text"
+            id="proprietario"
+            placeholder="Ex.: Emanuel Viktor"
+            required
+            maxlength="70"
+          />
+
+          <label for="placa">Placa do veículo</label>
+          <input
+            type="text"
+            id="placa"
+            placeholder="ABC1D23"
+            required
+            maxlength="7"
+          />
+
+          <label for="modelo">Modelo do veículo</label>
+          <input
+            type="text"
+            id="modelo"
+            placeholder="Ex.: Honda Civic"
+            required
+            maxlength="50"
+          />
+
+          <label for="tipo">Tipo de veículo</label>
+          <select id="tipo" required>
+            <option value="">Selecione o tipo</option>
+            <option value="Carro">Carro</option>
+            <option value="Moto">Moto</option>
+          </select>
+
+          <label for="telefone"
+            >Telefone <span class="opcional">(opcional)</span></label
+          >
+          <input
+            type="tel"
+            id="telefone"
+            placeholder="(83) 99999-9999"
+            maxlength="20"
+          />
+
+          <div class="modal-botoes">
+            <button type="button" class="btn-cancelar" id="cancelBtn">
+              Cancelar
+            </button>
+            <button type="submit" class="btn-confirmar">Salvar cadastro</button>
+          </div>
+        </form>
+      </div>
+    </div>
+    <div class="toast" id="toast"></div>
+  </body>
+</html>
