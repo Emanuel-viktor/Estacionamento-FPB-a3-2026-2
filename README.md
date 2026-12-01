@@ -48,16 +48,27 @@ cd nome-do-projeto
 
 3. Abra o arquivo `index.html` no navegador ou utilize a extensão Live Server no Visual Studio Code.
 
+---
+
 ## 👥 Equipe de Desenvolvimento
 
-- Emanuel Viktor
-- Victor Maximínio
+| Participantes |
+|--------------|
+| Victor Maximino de Souza |
+| Emanuel Viktor de Souza Bezerra |
 
+---
+
+## 👨‍🏫 Professor
+
+- Guilherme Jose 
+
+---
 ## 📚 Disciplina
 
-Faculdade Internacional da Paraíba - FPB
+ Inovação , Sustentabilidade e competitividade empresarial 
 
-Projeto A3 - 2026.1
+Projeto A3 - 2026.2
 
 ## 📄 Licença
 
